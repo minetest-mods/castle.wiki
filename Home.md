@@ -9,41 +9,41 @@ This is a mod all about creating castles and castle dungeons. Many of the nodes 
 
 Contains as of now:
 
- *Walls, Corner-walls,
- *Castlestone Stairs, Slabs, and Pillars
- *Jailbars
- *Hides
- *Arrows and Arrowslits
- *Rubble
- *Weapons
- *Chandeliers
- *Tapestries
+* Walls, Corner-walls,
+ * Castlestone Stairs, Slabs, and Pillars
+ * Jailbars
+ * Hides
+ * Arrows and Arrowslits
+ * Rubble
+ * Weapons
+ * Chandeliers
+ * Tapestries
 and more!
 
 Big release coming soon.  ;)  Stay tuned.
 
 Planned features (anything with question mark means that I am either unsure or don't know how to accomplish it ;)
 
- *More/Better weapons
- *More decorations
- *More nodes
- *Redone columns
- *More doors
- *Gatehouse mod
- *Armor
- *More magical items (mana, orbs, potions...)
- *Crowns/capes/player decor
- *Flags
- *Brewery/Liquor (liquor effects is another thing altogether)
- *Tannery?
- *Dye Vats?
- *Books? (that is an interesting one... I'll write a post on it later)
- *Guards?
- *Player status (King, queen, etc.)?
- *Foods?
- *Horses/Livestock?
- *Ruins?
+ * More/Better weapons
+ * More decorations
+ * More nodes
+ * Redone columns
+ * More doors
+ * Gatehouse mod
+ * Armor
+ * More magical items (mana, orbs, potions...)
+ * Crowns/capes/player decor
+ * Flags
+ * Brewery/Liquor (liquor effects is another thing altogether)
+ * Tannery?
+ * Dye Vats?
+ * Books? (that is an interesting one... I'll write a post on it later)
+ * Guards?
+ * Player status (King, queen, etc.)?
+ * Foods?
+ * Horses/Livestock?
+ * Ruins?
 
-*Modpack Configurator 
+* Modpack Configurator 
 
 This mod will be changed into a modpack, so new pages will appear as those mods are released on GH.
