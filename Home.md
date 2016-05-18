@@ -9,7 +9,7 @@ This is a mod all about creating castles and castle dungeons. Many of the nodes 
 
 Contains as of now:
 
-* Walls, Corner-walls,
+ * Walls, Corner-walls,
  * Castlestone Stairs, Slabs, and Pillars
  * Jailbars
  * Hides
